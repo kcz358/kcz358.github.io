@@ -3,108 +3,264 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="Kaichen Zhang and Bootstrap contributors">
-    <meta name="generator" content="Hugo 0.84.0">
-    <title>kcz358</title>
+    <meta name="description" content="Kaichen Zhang (张恺宸) — Ph.D. Student at The University of Hong Kong (HKU ECE) and Core Contributor of LMMs-Lab.">
+    <meta name="author" content="Kaichen Zhang">
+    <title>Kaichen Zhang — Academic Homepage</title>
 
-    <link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/headers/">
-
-    
-
-    <!-- Bootstrap core CSS -->
-<link href="./css/bootstrap.min.css" rel="stylesheet">
-
-    <style>
-      .bd-placeholder-img {
-        font-size: 1.125rem;
-        text-anchor: middle;
-        -webkit-user-select: none;
-        -moz-user-select: none;
-        user-select: none;
-      }
-
-      @media (min-width: 768px) {
-        .bd-placeholder-img-lg {
-          font-size: 3.5rem;
-        }
-      }
-    </style>
-
-    
-    <!-- Custom styles for this template -->
-    <link href="./css/headers.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+    <link href="./css/academic.css" rel="stylesheet">
+    <script src="./js/site.js"></script>
   </head>
   <body>
-    
-<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
-  <symbol id="bootstrap" viewBox="0 0 118 94">
-    <title>Bootstrap</title>
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M24.509 0c-6.733 0-11.715 5.893-11.492 12.284.214 6.14-.064 14.092-2.066 20.577C8.943 39.365 5.547 43.485 0 44.014v5.972c5.547.529 8.943 4.649 10.951 11.153 2.002 6.485 2.28 14.437 2.066 20.577C12.794 88.106 17.776 94 24.51 94H93.5c6.733 0 11.714-5.893 11.491-12.284-.214-6.14.064-14.092 2.066-20.577 2.009-6.504 5.396-10.624 10.943-11.153v-5.972c-5.547-.529-8.934-4.649-10.943-11.153-2.002-6.484-2.28-14.437-2.066-20.577C105.214 5.894 100.233 0 93.5 0H24.508zM80 57.863C80 66.663 73.436 72 62.543 72H44a2 2 0 01-2-2V24a2 2 0 012-2h18.437c9.083 0 15.044 4.92 15.044 12.474 0 5.302-4.01 10.049-9.119 10.88v.277C75.317 46.394 80 51.21 80 57.863zM60.521 28.34H49.948v14.934h8.905c6.884 0 10.68-2.772 10.68-7.727 0-4.643-3.264-7.207-9.012-7.207zM49.948 49.2v16.458H60.91c7.167 0 10.964-2.876 10.964-8.281 0-5.406-3.903-8.178-11.425-8.178H49.948z"></path>
-  </symbol>
-  <symbol id="home" viewBox="0 0 16 16">
-    <path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4H2.5z"/>
-  </symbol>
-  <symbol id="speedometer2" viewBox="0 0 16 16">
-    <path d="M8 4a.5.5 0 0 1 .5.5V6a.5.5 0 0 1-1 0V4.5A.5.5 0 0 1 8 4zM3.732 5.732a.5.5 0 0 1 .707 0l.915.914a.5.5 0 1 1-.708.708l-.914-.915a.5.5 0 0 1 0-.707zM2 10a.5.5 0 0 1 .5-.5h1.586a.5.5 0 0 1 0 1H2.5A.5.5 0 0 1 2 10zm9.5 0a.5.5 0 0 1 .5-.5h1.5a.5.5 0 0 1 0 1H12a.5.5 0 0 1-.5-.5zm.754-4.246a.389.389 0 0 0-.527-.02L7.547 9.31a.91.91 0 1 0 1.302 1.258l3.434-4.297a.389.389 0 0 0-.029-.518z"/>
-    <path fill-rule="evenodd" d="M0 10a8 8 0 1 1 15.547 2.661c-.442 1.253-1.845 1.602-2.932 1.25C11.309 13.488 9.475 13 8 13c-1.474 0-3.31.488-4.615.911-1.087.352-2.49.003-2.932-1.25A7.988 7.988 0 0 1 0 10zm8-7a7 7 0 0 0-6.603 9.329c.203.575.923.876 1.68.63C4.397 12.533 6.358 12 8 12s3.604.532 4.923.96c.757.245 1.477-.056 1.68-.631A7 7 0 0 0 8 3z"/>
-  </symbol>
-  <symbol id="table" viewBox="0 0 16 16">
-    <path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2zm15 2h-4v3h4V4zm0 4h-4v3h4V8zm0 4h-4v3h3a1 1 0 0 0 1-1v-2zm-5 3v-3H6v3h4zm-5 0v-3H1v2a1 1 0 0 0 1 1h3zm-4-4h4V8H1v3zm0-4h4V4H1v3zm5-3v3h4V4H6zm4 4H6v3h4V8z"/>
-  </symbol>
-  <symbol id="people-circle" viewBox="0 0 16 16">
-    <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
-    <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z"/>
-  </symbol>
-  <symbol id="grid" viewBox="0 0 16 16">
-    <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zM2.5 2a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3zm6.5.5A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm1.5-.5a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3zM1 10.5A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm1.5-.5a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3zm6.5.5A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3zm1.5-.5a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3z"/>
-  </symbol>
-</svg>
-
-<main>
-
-  <div class="container">
-    <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
-      <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-dark text-decoration-none">
-        <span class="fs-4">My HomePage</span>
-      </a>
-
-      <ul class="nav nav-pills">
-        <li class="nav-item"><a href="./index.html" class="nav-link active" aria-current="page">Home</a></li>
-        <li class="nav-item"><a href="./publication.html" class="nav-link">Publication</a></li>
-        <li class="nav-item"><a href="./experience.html" class="nav-link">Experience</a></li>
-        <li class="nav-item"><a href="./about.html" class="nav-link">About Me</a></li>
-      </ul>
+    <header class="site-header">
+      <div class="container-narrow site-header-inner">
+        <a href="./index.html" class="site-brand">Kaichen Zhang</a>
+        <div class="site-nav-wrap">
+          <ul class="site-nav">
+            <li><a href="./index.html" class="active" aria-current="page">Home</a></li>
+            <li><a href="./publication.html">Publications</a></li>
+            <li><a href="./experience.html">Experience</a></li>
+            <li><a href="./about.html">About</a></li>
+          </ul>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+        </div>
+      </div>
     </header>
 
-    <!--Create a introduction paragraph for me-->
-    <div class="p-5 mb-4 bg-light rounded-3">
-    <div class="container-fluid py-5">
-        <h1 class="display-5 fw-bold">Hello, I'm Zhang Kaichen（张恺宸）</h1>
-        <p class="col-md-10 fs-4">I am a PhD student at HKU ECE. I am also a core contributor of <a class="link-opacity-100" href="https://www.lmms-lab.com/">LMMS-Lab</a>. </p>
-        <p class="fw-medium">I am a PhD student at HKU ECE, supervised by <a class="link-opacity-100" href="https://xjqi.github.io/">Prof. Xiaojuan Qi</a>.
-            I was a FYP-URECA student at MMLab@NTU, supervised by
-            <a class="link-opacity-100" href="https://liuziwei7.github.io/">Prof. Ziwei Liu</a>.
-            In LMMs-Lab, I have contributed to several key projects including <a class="link-opacity-100" href="https://github.com/EvolvingLMMs-Lab/lmms-eval">lmms-eval</a> (a comprehensive evaluation toolkit for LMMs), <a class="link-opacity-100" href="https://github.com/EvolvingLMMs-Lab/multimodal-sae">multimodal-sae</a> (an auto-interpretation pipeline using Sparse Autoencoders), and <a class="link-opacity-100" href="https://github.com/EvolvingLMMs-Lab/lmms-engine">lmms-engine</a> (a flexible training framework for multimodal models).
-            I am fortunate to be supervised by many amazing researchers. I am very honored and lucky to receive a lot of guidance from <a class="link-opacity-100" href="https://www.brianboli.com/">Bo Li</a> and <a class="link-opacity-100" href="https://www.microsoft.com/en-us/research/people/yifeishen/">Yifei Shen</a>. I am grateful to every collaborator I have worked with—some are listed in <a class="link-opacity-100" href="./about.html">About Me</a>.
-        </p>
-        <!--Replace this learn more button with logos of GitHub, Twitter, Linkedin, Google scholar, I will prepare the logo png in asset-->
-        
-        <a href="https://github.com/kcz358" target="_blank"><img src="./asset/github.png" alt="GitHub" width="50px" height="50px"></a>
-        <a href="https://x.com/KaichenZhang358" target="_blank"><img src="./asset/twitter.jpg" alt="Twitter" width="50px" height="50px" ></a>
-        <a href="https://www.linkedin.com/in/kaichen-zhang-014b17219/" target="_blank"><img src="./asset/linkedin.png" alt="LinkedIn" width="50px" height="50px"></a>
-        <a href="https://scholar.google.com/citations?user=4_mo8-oAAAAJ&hl=zh-CN" target="_blank"><img src="./asset/Google_Scholar.png" alt="Google Scholar" width="50px" height="50px"></a>
-        <hr>
-        <p class="fw-medium">Email: kaichenzhang358[at]outlook.com, zhan0564[at]e.ntu.edu.sg</p>
-    </div> 
+    <main>
+      <div class="container-narrow">
+        <!-- Academic Profile / Bio -->
+        <section class="hero">
+          <div class="hero-eyebrow">
+            <span class="hero-eyebrow-dot"></span>
+            Ph.D. Student · HKU ECE
+          </div>
+          <h1 class="hero-title">
+            Kaichen Zhang <span class="cn-name">张恺宸</span>
+          </h1>
+          <p class="hero-affiliation">
+            Doctor of Philosophy Student at <strong>The University of Hong Kong</strong> · Core Contributor at <a href="https://www.lmms-lab.com/" target="_blank" rel="noopener"><strong>LMMs-Lab</strong></a>
+          </p>
+
+          <div class="bio-content">
+            <p>
+              I am a Ph.D. student in the Department of Electrical and Electronic Engineering (ECE) at The University of Hong Kong (HKU), supervised by <a href="https://xjqi.github.io/" target="_blank" rel="noopener">Prof. Xiaojuan Qi</a>. Previously, I worked as a Research Assistant at Microsoft and an AI Research Intern at MiroMind (Shanda AI Research), and completed my B.Sc. (Highest Distinction) in Data Science and Artificial Intelligence at Nanyang Technological University, where I was an FYP-URECA student at MMLab@NTU supervised by <a href="https://liuziwei7.github.io/" target="_blank" rel="noopener">Prof. Ziwei Liu</a>.
+            </p>
+            <p>
+              As a core contributor of <a href="https://www.lmms-lab.com/" target="_blank" rel="noopener">LMMs-Lab</a>, I have built and contributed to several widely used open-source projects, including <a href="https://github.com/EvolvingLMMs-Lab/lmms-eval" target="_blank" rel="noopener">lmms-eval</a>, <a href="https://github.com/EvolvingLMMs-Lab/multimodal-sae" target="_blank" rel="noopener">multimodal-sae</a>, and <a href="https://github.com/EvolvingLMMs-Lab/lmms-engine" target="_blank" rel="noopener">lmms-engine</a>.
+            </p>
+            <p>
+              I am deeply fortunate to receive guidance from many wonderful mentors and collaborators, including <a href="https://www.brianboli.com/" target="_blank" rel="noopener">Bo Li</a> and <a href="https://www.microsoft.com/en-us/research/people/yifeishen/" target="_blank" rel="noopener">Yifei Shen</a>—more are listed on my <a href="./about.html">About</a> page.
+            </p>
+          </div>
+
+          <div class="social-bar">
+            <a class="social-pill" href="https://scholar.google.com/citations?user=4_mo8-oAAAAJ&hl=zh-CN" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z"/></svg>
+              Google Scholar
+            </a>
+            <a class="social-pill" href="https://github.com/kcz358" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              GitHub
+            </a>
+            <a class="social-pill" href="https://x.com/KaichenZhang358" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              X (Twitter)
+            </a>
+            <a class="social-pill" href="https://www.linkedin.com/in/kaichen-zhang-014b17219/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+
+          <div class="email-line">
+            <span>Email:</span>
+            <code>kaichenzhang [at] connect.hku.hk</code>
+            <code>kaichenzhang358 [at] outlook.com</code>
+            <code>zhan0564 [at] e.ntu.edu.sg</code>
+          </div>
+        </section>
+
+        <!-- Open-Source Projects -->
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title">Open-Source Contributions</h2>
+            <a class="section-more" href="https://www.lmms-lab.com/" target="_blank" rel="noopener">LMMs-Lab &rarr;</a>
+          </div>
+          <div class="project-grid">
+            <a class="project-card" href="https://github.com/EvolvingLMMs-Lab/lmms-eval" target="_blank" rel="noopener">
+              <div class="project-card-title">
+                <span>lmms-eval</span>
+                <span>&nearr;</span>
+              </div>
+              <p class="project-card-desc">A comprehensive evaluation toolkit for Large Multimodal Models across diverse benchmarks.</p>
+            </a>
+            <a class="project-card" href="https://github.com/EvolvingLMMs-Lab/multimodal-sae" target="_blank" rel="noopener">
+              <div class="project-card-title">
+                <span>multimodal-sae</span>
+                <span>&nearr;</span>
+              </div>
+              <p class="project-card-desc">An automated feature-interpretation pipeline for multimodal models using Sparse Autoencoders.</p>
+            </a>
+            <a class="project-card" href="https://github.com/EvolvingLMMs-Lab/lmms-engine" target="_blank" rel="noopener">
+              <div class="project-card-title">
+                <span>lmms-engine</span>
+                <span>&nearr;</span>
+              </div>
+              <p class="project-card-desc">A flexible and scalable training framework for multimodal foundation models.</p>
+            </a>
+          </div>
+        </section>
+
+        <!-- Selected Recent Publications -->
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title">Selected Publications</h2>
+            <a class="section-more" href="./publication.html">All 12 publications &rarr;</a>
+          </div>
+
+          <div class="pub-list">
+            <article class="pub-item">
+              <h3 class="pub-title">TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding</h3>
+              <p class="pub-authors"><span class="author-me">Kaichen Zhang</span>, Wei Liu, Wei Huang, Peixian Chen, Weibo Gu, Xing Sun, Xiaojuan Qi</p>
+              <div class="pub-footer">
+                <span class="venue-badge is-preprint">arXiv 2026</span>
+                <div class="pub-links">
+                  <a class="pub-link" href="https://kcz358.github.io/TileStream/" target="_blank" rel="noopener">Project</a>
+                  <a class="pub-link" href="https://arxiv.org/abs/2612.24502" target="_blank" rel="noopener">Paper</a>
+                  <a class="pub-link" href="https://github.com/kcz358/TileStream" target="_blank" rel="noopener">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item">
+              <h3 class="pub-title">Aero Realtime: Fully Aligned Input-Output Streams for Low-Latency Streaming Multimodal Generation</h3>
+              <p class="pub-authors"><span class="author-me">Kaichen Zhang</span>, Wei Huang, Keming Wu, Bo Li, Xiaojuan Qi</p>
+              <div class="pub-footer">
+                <span class="venue-badge is-preprint">arXiv 2026</span>
+                <div class="pub-links">
+                  <a class="pub-link" href="https://arxiv.org/abs/2608.08469" target="_blank" rel="noopener">Paper</a>
+                  <a class="pub-link" href="https://github.com/kcz358/aero-realtime" target="_blank" rel="noopener">Code</a>
+                  <a class="pub-link" href="https://huggingface.co/spaces/kcz358/aero-realtime-demo" target="_blank" rel="noopener">Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item">
+              <h3 class="pub-title">Mage-VL: An Efficient Codec-Native Streaming Multimodal Foundation Model</h3>
+              <p class="pub-authors">Senqiao Yang, <span class="author-me">Kaichen Zhang</span>, Zhaoyang Jia, Jinghao Guo, Yifei Shen, Xinjie Zhang, Xiaoyi Zhang, Haoqing Wang, Xiao Li, Peng Zhang, Xiang An, Yin Xie, Zhening Liu, Xun Guo, Jiahao Li, Shicheng Zheng, Jinglu Wang, Zongyu Guo, Wenxuan Xie, Zihan Zheng, Yuxuan Luo, Bin Li, Yan Lu</p>
+              <div class="pub-footer">
+                <span class="venue-badge is-preprint">arXiv 2026</span>
+                <div class="pub-links">
+                  <a class="pub-link" href="https://microsoft.github.io/Mage" target="_blank" rel="noopener">Project</a>
+                  <a class="pub-link" href="https://arxiv.org/abs/2607.24904" target="_blank" rel="noopener">Paper</a>
+                  <a class="pub-link" href="https://github.com/microsoft/Mage" target="_blank" rel="noopener">Code</a>
+                  <a class="pub-link" href="https://huggingface.co/collections/microsoft/mage" target="_blank" rel="noopener">Collections</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item">
+              <h3 class="pub-title">OpenMMReasoner: Pushing the Frontiers for Multimodal Reasoning with an Open and General Recipe</h3>
+              <p class="pub-authors"><span class="author-me">Kaichen Zhang</span>*, Keming Wu*, Zuhao Yang, Bo Li, Kairui Hu, Bin Wang, Ziwei Liu, Xingxuan Li, Lidong Bing</p>
+              <div class="pub-footer">
+                <span class="venue-badge">CVPR 2026</span>
+                <div class="pub-links">
+                  <a class="pub-link" href="https://arxiv.org/abs/2511.16334" target="_blank" rel="noopener">Paper</a>
+                  <a class="pub-link" href="https://github.com/EvolvingLMMs-Lab/OpenMMReasoner" target="_blank" rel="noopener">Code</a>
+                  <a class="pub-link" href="https://huggingface.co/collections/lmms-lab/openmmreasoner" target="_blank" rel="noopener">Collections</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item">
+              <h3 class="pub-title">LongVT: Incentivizing "Thinking with Long Videos" via Native Tool Calling</h3>
+              <p class="pub-authors">Zuhao Yang*, Sudong Wang*, <span class="author-me">Kaichen Zhang</span>*, Keming Wu, Sicong Leng, Yifan Zhang, Bo Li, Chengwei Qin, Shijian Lu, Xingxuan Li, Lidong Bing</p>
+              <div class="pub-footer">
+                <span class="venue-badge">CVPR 2026</span>
+                <div class="pub-links">
+                  <a class="pub-link" href="https://arxiv.org/abs/2511.20785" target="_blank" rel="noopener">Paper</a>
+                  <a class="pub-link" href="https://github.com/EvolvingLMMs-Lab/LongVT" target="_blank" rel="noopener">Code</a>
+                  <a class="pub-link" href="https://huggingface.co/collections/lmms-lab/longvt" target="_blank" rel="noopener">Collections</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-item">
+              <h3 class="pub-title">Large Multi-modal Models Can Interpret Features in Large Multi-modal Models</h3>
+              <p class="pub-authors"><span class="author-me">Kaichen Zhang</span>, Yifei Shen, Bo Li, Ziwei Liu</p>
+              <div class="pub-footer">
+                <span class="venue-badge">ICCV 2025</span>
+                <div class="pub-links">
+                  <a class="pub-link" href="https://arxiv.org/abs/2411.14982" target="_blank" rel="noopener">Paper</a>
+                  <a class="pub-link" href="https://github.com/EvolvingLMMs-Lab/multimodal-sae" target="_blank" rel="noopener">Code</a>
+                  <a class="pub-link" href="https://huggingface.co/collections/lmms-lab/multimodal-sae-674026e4e7bc8c29c70bc3a3" target="_blank" rel="noopener">Collections</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Recent Education & Experience Snapshot -->
+        <section class="section">
+          <div class="section-header">
+            <h2 class="section-title">Recent Journey</h2>
+            <a class="section-more" href="./experience.html">Full experience &rarr;</a>
+          </div>
+          <div class="exp-compact-list">
+            <div class="exp-compact-item">
+              <div class="exp-logo-box"><img src="./asset/hku.svg" alt="The University of Hong Kong logo"></div>
+              <div class="exp-compact-main">
+                <p class="exp-compact-title">The University of Hong Kong</p>
+                <p class="exp-compact-sub">Doctor of Philosophy (Ph.D.), ECE</p>
+              </div>
+              <div class="exp-meta-right">
+                <span class="exp-date">2026 – Present</span>
+                <span class="badge-present">Present</span>
+              </div>
+            </div>
+
+            <div class="exp-compact-item">
+              <div class="exp-logo-box"><img src="./asset/microsoft.svg" alt="Microsoft logo"></div>
+              <div class="exp-compact-main">
+                <p class="exp-compact-title">Microsoft</p>
+                <p class="exp-compact-sub">Research Assistant · Full-time · China</p>
+              </div>
+              <div class="exp-meta-right">
+                <span class="exp-date">Mar 2026 – Aug 2026</span>
+              </div>
+            </div>
+
+            <div class="exp-compact-item">
+              <div class="exp-logo-box"><img src="./asset/miromind.png" alt="MiroMind logo"></div>
+              <div class="exp-compact-main">
+                <p class="exp-compact-title">MiroMind, Shanda AI Research</p>
+                <p class="exp-compact-sub">AI Research Intern</p>
+              </div>
+              <div class="exp-meta-right">
+                <span class="exp-date">Jun 2025 – Jan 2026</span>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
-  </div>
+    </main>
 
-
-</main>
-
-
-    <script src="./js/bootstrap.bundle.min.js"></script>
-      
+    <footer class="site-footer">
+      <div class="container-narrow site-footer-inner">
+        <span>&copy; 2026 Kaichen Zhang</span>
+        <div class="footer-links">
+          <a href="https://scholar.google.com/citations?user=4_mo8-oAAAAJ&hl=zh-CN" target="_blank" rel="noopener">Scholar</a>
+          <a href="https://github.com/kcz358" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://x.com/KaichenZhang358" target="_blank" rel="noopener">X</a>
+          <a href="https://www.linkedin.com/in/kaichen-zhang-014b17219/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
